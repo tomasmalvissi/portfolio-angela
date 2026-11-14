@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Angela Ellena — Portfolio</title>
-  <meta name="description" content="Portfolio de Angela Ellena: producción de moda y creación de marca.">
+  <meta name="description" content="Portfolio de Angela Ellena: indumentaria, estilismo y comunicación visual.">
   <meta property="og:title" content="Angela Ellena — Portfolio">
-  <meta property="og:description" content="Imagen, moda y marca, contadas en primera persona.">
+  <meta property="og:description" content="Proyectos de indumentaria, estilismo y comunicación visual, desde el concepto hasta su desarrollo.">
   <meta property="og:image" content="sweet-chaos/assets/img/full/a01.jpg">
-  <meta name="theme-color" content="#EEEAE3">
+  <meta name="theme-color" content="#FFFFFF">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Pinyon+Script&display=swap">
@@ -49,9 +49,9 @@
     .cap a:hover { color: var(--ae-soft); }
     @media (max-width: 760px) {
       .frame { height: min(72svh, 125vw); }
-      .caps { grid-template-columns: auto 1fr; }
+      .caps { grid-template-columns: auto 1fr; gap: 6px 12px; }
       .cap { white-space: nowrap; }
-      .cap { font-size: 1rem; }
+      .cap { font-size: clamp(.8rem, 3.6vw, 1rem); } /* "Indumentaria · Estilismo · Comunicación" + "Proyectos ↓" entran en un renglón */
       .cap.c { grid-column: 1 / -1; grid-row: 1; text-align: left; }
     }
     .intro { margin: clamp(32px, 6vw, 80px) auto clamp(48px, 7vw, 90px); max-width: 22ch; text-align: center; font-family: var(--ae-f-bodoni); font-weight: 400; font-size: clamp(1.6rem, 1rem + 2.4vw, 3.4rem); line-height: 1.1; letter-spacing: -.02em; }
@@ -135,13 +135,13 @@
         <img data-src="assets/home/h17.jpg" width="936" height="526" alt="">
       </div>
       <div class="caps wrap">
-        <span class="cap it" data-en="Design · Fashion · Brand">Diseño · Moda · Marca</span>
+        <span class="cap it" data-en="Apparel · Styling · Communication">Indumentaria · Estilismo · Comunicación</span>
         <span class="cap c it" data-en="B.A. in Design and Innovation">Licenciada en Diseño e Innovación</span>
         <a class="cap r it" href="#proyectos" data-en="Projects ↓">Proyectos ↓</a>
       </div>
   </section>
 
-  <p class="intro wrap rv" id="proyectos" data-en="Image, fashion and brand, <em>told in the first person.</em>">Imagen, moda y marca, <em>contadas en primera persona.</em></p>
+  <p class="intro wrap rv" id="proyectos" data-en="Apparel, styling and visual communication projects, <em>from concept to development.</em>">Proyectos de indumentaria, estilismo y comunicación visual, <em>desde el concepto hasta su desarrollo.</em></p>
 
   <div class="wrap">
   <section class="group" aria-labelledby="g1">
@@ -175,10 +175,10 @@
         <span class="meta small soft"><span data-en="Brand creation · Co-founder">Creación de marca · Cofundadora</span><span>2025 — 2026</span></span>
       </a>
       <div class="strip">
-        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/hero.jpg" width="675" height="900" alt="" loading="lazy"></a>
-        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/f2.jpg" width="675" height="900" alt="" loading="lazy"></a>
-        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/l6.jpg" width="854" height="900" alt="" loading="lazy"></a>
-        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/m6.jpg" width="506" height="900" alt="" loading="lazy"></a>
+        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/p1.jpg" width="720" height="900" alt="" loading="lazy"></a>
+        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/p2.jpg" width="720" height="900" alt="" loading="lazy"></a>
+        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/p3.jpg" width="720" height="900" alt="" loading="lazy"></a>
+        <a href="marie-claires/" tabindex="-1" aria-hidden="true"><img src="marie-claires/assets/img/grid/p4.jpg" width="720" height="900" alt="" loading="lazy"></a>
       </div>
     </li>
     </ol>
@@ -193,7 +193,7 @@
           <span class="t-txt">Materia Viva, <em data-en="the biology of dressing">la biología del vestir</em></span>
           <span></span>
           <span class="meta small soft"><span data-en="Academic project">Proyecto académico</span><span data-en="Biomaterials">Biomateriales</span></span>
-          <p class="t-desc" data-en="Speculative research on biomaterials such as mycelium, algae and bacterial cellulose, and on therapeutic, regenerative textiles that interact with the body in a future scenario.">Investigación prospectiva sobre biomateriales como micelio, algas y celulosa bacteriana, y sobre textiles terapéuticos y regenerativos que interactúan con el cuerpo en un escenario futuro.</p>
+          <p class="t-desc" data-en="Research on biomaterials and their use in developing therapeutic and regenerative textiles. The project imagines a 2035 scenario in which clothing could interact with the body, help the skin recover and contribute to health care.">Investigación sobre biomateriales y su aplicación en el desarrollo de textiles terapéuticos y regenerativos. El proyecto plantea un escenario hacia 2035 en el que la indumentaria podría interactuar con el cuerpo, favorecer la recuperación de la piel y contribuir al cuidado de la salud.</p>
         </div>
       </li>
       <li class="item rv">
@@ -201,8 +201,8 @@
           <span class="num">—</span>
           <span class="t-txt" data-en="Collection <em>design</em>">Diseño de <em>colecciones</em></span>
           <span></span>
-          <span class="meta small soft"><span data-en="Academic projects">Proyectos académicos</span><span data-en="Avant-garde · Lingerie · Sportswear · Stage costume">Vanguardia · Lencería · Deportiva · Vestuario teatral</span></span>
-          <p class="t-desc" data-en="Concept and development of collections: trend research, textile selection, digital illustration, design proposals and technical documentation.">Conceptualización y desarrollo de colecciones: investigación de tendencias, selección de textiles, ilustración digital, propuestas de diseño y documentación técnica.</p>
+          <span class="meta small soft"><span data-en="Technical degree in Fashion Design">Tecnicatura en Diseño de Modas</span><span data-en="Collection development">Desarrollo de colecciones</span></span>
+          <p class="t-desc" data-en="Collections developed during my training in Fashion, Textile and Apparel Design. Each project starts from research and a concept of its own, developed through the choice of materials, illustrations, design proposals and technical sheets.">Colecciones desarrolladas durante mi formación en Diseño de Modas, Textiles e Indumentaria. Cada proyecto parte de una investigación y un concepto propio, que se desarrolla a través de la selección de materiales, ilustraciones, propuestas de diseño y fichas técnicas.</p>
         </div>
       </li>
     </ul>

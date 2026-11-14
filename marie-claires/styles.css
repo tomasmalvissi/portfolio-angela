@@ -1,9 +1,9 @@
 /* Marie Claire's — caso de creación de marca.
    Modelo: editorial "quiet luxury" (mucho aire, títulos grandes en minúscula, capítulos numerados,
    una sección horizontal y un slider infinito). Colores y letras salen de la identidad de la marca:
-   papel crema, tinta negra, bordó de acento; script para la firma, serif fina para los títulos. */
+   papel blanco, tinta negra, bordó de acento; script para la firma, serif fina para los títulos. */
 :root {
-  --paper: #F3EEE6;
+  --paper: #FFFFFF;
   --paper-deep: #E9E2D7;
   --ink: #171414;
   --ink-soft: #6F665D;
@@ -213,10 +213,15 @@ body {
 .slogan-quote p { margin: 0; font-family: var(--f-serif); font-weight: 300; font-size: clamp(2.6rem, 1rem + 7.4vw, 9.5rem); line-height: 0.98; letter-spacing: -0.015em; }
 .slogan-quote em { font-family: var(--f-script); font-style: normal; font-size: 1.05em; line-height: 1.2; }
 .slogan-row { display: grid; gap: 32px; margin-top: clamp(40px, 6vw, 90px); align-items: end; }
-.slogan-row .ch-text { max-width: 36ch; }
+.slogan-row .ch-text { max-width: 30ch; font-size: clamp(1.15rem, 0.9rem + 0.9vw, 1.6rem); line-height: 1.45; }
 .slogan-img { width: 100%; max-width: 620px; }
 .slogan .look figcaption { color: color-mix(in srgb, var(--paper) 70%, transparent); }
-@media (min-width: 900px) { .slogan-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); } .slogan-img { justify-self: end; } }
+@media (min-width: 900px) {
+  .slogan-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  .slogan-img { justify-self: end; }
+  /* El texto termina a la altura del borde inferior de la imagen, no de su epígrafe. */
+  .slogan-row .ch-text { padding-bottom: calc(10px + var(--s-label) * 1.6); }
+}
 
 /* ---------- Redes: scroll horizontal ---------- */
 .hscroll { border-top: 1px solid var(--rule); margin-top: clamp(60px, 8vw, 120px); }
@@ -254,7 +259,7 @@ body {
 @media (min-width: 1200px) { .clips { grid-template-columns: repeat(3, 1fr); } .clip:nth-child(even) { margin-top: 0; } .clip:nth-child(3n+2) { margin-top: 80px; } }
 
 /* ---------- Verano: slider infinito ---------- */
-.summer { border-top: 1px solid var(--rule); margin-top: clamp(60px, 8vw, 120px); padding: clamp(70px, 10vw, 140px) 0 clamp(60px, 8vw, 120px); background: var(--paper-deep); }
+.summer { border-top: 1px solid var(--rule); margin-top: clamp(60px, 8vw, 120px); padding: clamp(70px, 10vw, 140px) 0 clamp(60px, 8vw, 120px); background: var(--paper); }
 .summer-head { display: grid; gap: 18px; margin-bottom: clamp(36px, 5vw, 70px); }
 .summer-head .ch-title { margin-top: 0; }
 .summer-tag { color: var(--bordo); align-self: end; }

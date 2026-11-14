@@ -1,7 +1,7 @@
 /* Sweet Chaos — editorial one-page.
    Layout: huge two-voice title (romantic serif italic vs. condensed grotesk) with a photo
    wedged between; lookbook split like a record into Lado A / Lado B on an offset 12-col grid.
-   Single deliberate look: bone paper + ink, all type in ink; the contrast lives in the two typefaces, not in color. */
+   Single deliberate look: white paper + ink, all type in ink; the contrast lives in the two typefaces, not in color. */
 :root {
   /* Hueso, tinta, líneas y letras vienen de ../assets/site.css (--ae-*) */
   --bone-deep: #E2DDD5;
@@ -214,23 +214,24 @@ body { font-size: var(--s-body); }
   text-transform: uppercase;
   letter-spacing: 0;
 }
+/* Bajada: un solo bloque a la derecha, todo en la cursiva Bodoni (el título queda a la izquierda). */
 .concept-cols {
   display: grid;
-  gap: 32px;
-  align-items: end;
-  max-width: 1100px;
+  gap: 18px;
+  width: 100%;
+  max-width: 30rem;
   margin-left: auto;
-}
-.concept-cols p { margin: 0; max-width: 42ch; }
-.concept-pull {
-  font-family: var(--ae-f-bodoni);
-  font-style: italic;
-  font-size: var(--s-lead);
-  line-height: 1.1;
   border-top: 1px solid var(--ae-ink);
   padding-top: 16px;
+  font-family: var(--ae-f-bodoni);
+  font-style: italic;
 }
-@media (min-width: 800px) { .concept-cols { grid-template-columns: 1fr 1fr; gap: 64px; } }
+.concept-cols p { margin: 0; }
+.concept-cols p:first-child { font-size: clamp(1.15rem, 1rem + 0.6vw, 1.5rem); line-height: 1.35; }
+.concept-pull {
+  font-size: var(--s-lead);
+  line-height: 1.1;
+}
 
 /* ---------- Encabezados de sección ---------- */
 .sec-head {

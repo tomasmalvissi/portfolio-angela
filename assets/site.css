@@ -8,7 +8,7 @@
    ========================================================================== */
 
 :root {
-  --ae-paper: #EEEAE3;   /* fondo hueso */
+  --ae-paper: #FFFFFF;   /* fondo blanco */
   --ae-ink: #161312;     /* casi negro: texto y fondo del pie */
   --ae-pink: #FB0292;    /* Pantone 17-2435 TN Pink Glo: único color de hover */
   --ae-soft: #6E675F;    /* texto secundario */
