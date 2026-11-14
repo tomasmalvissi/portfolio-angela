@@ -14,28 +14,6 @@
     lastY = y;
   }
 
-  /* ---------- Slider infinito (verano) ---------- */
-  // Se duplica la tira para que el loop no tenga corte. Las copias no se leen ni se enfocan.
-  document.querySelectorAll('[data-loop]').forEach((loop) => {
-    const track = loop.querySelector('.loop-track');
-    const originals = [...track.children];
-    originals.forEach((fig, i) => {
-      fig.querySelector('.look-btn').dataset.ref = 'loop-' + i;
-      const c = fig.cloneNode(true);
-      c.classList.add('in');
-      c.setAttribute('aria-hidden', 'true');
-      c.querySelector('.look-btn').tabIndex = -1;
-      c.querySelector('.look-btn').dataset.clone = '1';
-      track.appendChild(c);
-    });
-    if (!reduceMotion) {
-      const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
-      loop.style.setProperty('--loop-gap', gap / 2 + 'px');
-      loop.style.setProperty('--loop-dur', originals.length * 5 + 's');
-      loop.classList.add('is-running');
-    }
-  });
-
   /* ---------- Paralaje de la foto de portada ---------- */
   const para = document.querySelector('[data-parallax] img');
 

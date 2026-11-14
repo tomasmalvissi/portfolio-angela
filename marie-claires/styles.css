@@ -191,6 +191,8 @@ body {
 .grid-a .look--wide { grid-column: 1 / -1; }
 .grid-a .look--wide .look-btn { aspect-ratio: 5 / 4; }
 .grid-a .look--wide img { height: 100%; object-fit: cover; }
+.grid-a .look--fit .look-btn { aspect-ratio: auto; }
+.grid-a .look--fit img { height: auto; } /* piezas con texto: se ven enteras, sin recorte */
 .grid-duo .look--low { margin-top: clamp(40px, 12vw, 180px); }
 .mood-row { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: inherit; margin-top: clamp(12px, 3vw, 40px); align-items: start; }
 @media (min-width: 640px) { .mood-row { grid-template-columns: repeat(5, 1fr); } }
@@ -257,20 +259,6 @@ body {
 .clip:nth-child(even) { margin-top: clamp(30px, 7vw, 100px); }
 .clip video { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: var(--paper-deep); cursor: pointer; }
 @media (min-width: 1200px) { .clips { grid-template-columns: repeat(3, 1fr); } .clip:nth-child(even) { margin-top: 0; } .clip:nth-child(3n+2) { margin-top: 80px; } }
-
-/* ---------- Verano: slider infinito ---------- */
-.summer { border-top: 1px solid var(--rule); margin-top: clamp(60px, 8vw, 120px); padding: clamp(70px, 10vw, 140px) 0 clamp(60px, 8vw, 120px); background: var(--paper); }
-.summer-head { display: grid; gap: 18px; margin-bottom: clamp(36px, 5vw, 70px); }
-.summer-head .ch-title { margin-top: 0; }
-.summer-tag { color: var(--bordo); align-self: end; }
-@media (min-width: 900px) { .summer-head { grid-template-columns: auto minmax(0, 46ch) 1fr; align-items: end; gap: 3vw; } .summer-tag { justify-self: end; } }
-.loop { overflow: hidden; }
-.loop-track { display: flex; gap: clamp(12px, 1.4vw, 20px); width: max-content; }
-.loop-track .look { flex: none; width: clamp(170px, 42vw, 260px); }
-.loop.is-running .loop-track { animation: loop var(--loop-dur, 60s) linear infinite; }
-.loop.is-running:hover .loop-track { animation-play-state: paused; }
-@keyframes loop { to { transform: translateX(calc(-50% - var(--loop-gap, 10px))); } }
-@media (prefers-reduced-motion: reduce) { .loop { overflow-x: auto; } .loop.is-running .loop-track { animation: none; } }
 
 /* ---------- Diseñadora (igual que Sweet Chaos) ---------- */
 .designer {

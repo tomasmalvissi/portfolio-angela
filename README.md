@@ -24,7 +24,7 @@ sweet-chaos/        → Proyecto 01: Sweet Chaos, producción de moda (one-page,
 marie-claires/      → Proyecto 02: Marie Claire's, creación de marca (one-page, ES/EN)
   index.html        → el texto en español va en el HTML y el inglés en el atributo data-en
   styles.css
-  main.js           → idioma, menú, apariciones, carril horizontal de redes, slider de verano, lightbox, videos
+  main.js           → idioma, menú, apariciones, carril horizontal de redes, lightbox, videos
   assets/img/grid/  → fotos para la página (900 px)
   assets/img/full/  → fotos para ampliar (1600 px)
   assets/video/     → clips mp4 + portada de cada uno
